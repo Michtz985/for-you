@@ -1,0 +1,151 @@
+body {
+    background-image: url(fondito.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    display: flex;
+    gap: 25px;
+    
+}
+ .contenedor1{
+   display: flex;
+    background-color: #ffe4e4;
+    border-radius: 15px;
+    width: 250px;
+    height: 250px;
+    background-image: url(snoppy1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+    box-shadow: 0 100px 100px rgb(155, 1, 137);
+}
+
+
+.contenedor2{
+    display: flex;
+    background-color: #ffe4e4 ;
+    border-radius: 15px;
+    width: 250px;
+    height: 250px;
+    background-image: url(snoregalo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+     box-shadow: 0 100px 100px rgb(3, 29, 193);
+
+}
+
+.contenedor3{
+    display: flex;
+    background-color: #ffe4e4;
+    border-radius: 15px;
+    width: 250px;
+    height: 250px;
+    background-image: url(snoppy1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+    box-shadow: 0 100px 100px rgb(164, 4, 106);
+    
+}
+
+.contenedor4{
+    display: flex;
+    background-color: #ffe4e4;
+    border-radius: 15px;
+    width: 250px;
+    height: 250px;
+    background-image: url(/snop.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+     box-shadow: 0 100px 100px rgb(28, 1, 163);
+   
+}
+
+.texto{
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    display: none; /* oculto al inicio */
+    align-items: center;
+    margin: auto;
+    font-family: cursive;
+    border-radius: 12px;
+    background-color: rgba(197, 222, 8, 0.714);
+    width: 150px;
+
+}
+
+h1{
+    background-color: rgba(197, 222, 8, 0.714);
+    font-family: cursive;
+    border-radius: 15px;
+    width: 600px;
+    text-align: center;
+    animation: movi 2.5s ease-in-out infinite alternate;
+}
+
+@keyframes movi{
+    from {
+        transform: translateX(-20px);
+    }
+    to {
+        transform:translateX(20px);
+    }
+}
+
+#titulo{
+    transition: transform 0.3s ease;
+}
+
+#titulo:hover{
+    transform: scale(1.2);
+}
+
+
+/* */
+@media (max-width: 768px){
+
+    body{
+        padding: 20px;
+        gap: 20px;
+        min-height: 100svh;
+        background-position: center;
+        overflow-x: hidden;
+    }
+
+    .contenedor1,
+    .contenedor2,
+    .contenedor3,
+    .contenedor4{
+        width: 90%;
+        max-width: 280px;
+        aspect-ratio: 1 / 1;
+        height: auto;
+        box-shadow: 0 35px 45px rgba(0,0,0,0.35);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .texto{
+        display: none;              /* JS controla esto */
+        font-size: 1rem;
+        padding: 10px 14px;
+        max-width: 85%;
+        text-align: center;
+        line-height: 1.3;
+    }
+
+    h1{
+        width: 100%;
+        max-width: 320px;
+        font-size: 1.3rem;
+        padding: 10px;
+        text-align: center;
+    }
+}

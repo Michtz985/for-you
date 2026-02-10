@@ -1,0 +1,102 @@
+body{
+    background-image: url(photo.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    animation: fondo 6s linear infinite alternate;
+}
+
+@keyframes fondo {
+     0% {
+        background-size: 100%;                                        /* zoom es con size*/
+    }
+    50% {
+        background-size: 110%;
+    }
+    100% {
+        background-size: 100%;
+    }
+
+}
+
+.contenedor2{
+ width: 350px;
+ height: 350px;
+ background-image: url(tite.jpg);
+ box-shadow: 0 100px 100px rgb(57, 1, 66);
+ background-repeat: no-repeat;
+ background-size: cover;
+ border-radius: 20px;
+  
+}
+
+.texto2 {
+    box-shadow: black;
+    border-radius: 25px;
+    background: linear-gradient(270deg, #ff0080, #7928ca, #00f2fe);
+    margin: 85px;
+    color: rgb(23, 23, 23);
+    padding: 6px;
+    animation: movimiento 2.5s ease-in-out infinite alternate;
+    text-align: center;
+    animation: movi 2s ease-in-out infinite alternate;
+}
+
+@keyframes movi {
+    from {
+        transform: translateX(-30px);
+    }
+    to {
+        transform: translateX(30);
+    }
+}
+
+.texto{
+    display: flex;                
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+/* ====== RESPONSIVE MÓVIL ====== */
+@media (max-width: 768px) {
+
+    body{
+        padding: 20px;
+        background-position: center;
+        min-height: 100svh;
+    }
+
+    .contenedor2{
+        width: 90%;
+        max-width: 280px;
+        aspect-ratio: 1 / 1;
+    }
+
+    .texto2{
+        margin: 20px auto;
+        padding: 10px 15px;
+        max-width: 90%;
+        text-align: center;
+        font-size: 1rem;
+    }
+
+    .texto{
+        display: flex;
+        flex-direction: row;        /* ← BOTONES LADO A LADO */
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .texto button{
+        padding: 8px 14px;
+        font-size: 0.95rem;
+    }
+}
+
